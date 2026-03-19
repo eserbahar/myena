@@ -1,0 +1,112 @@
+.featuresGrid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 2px;
+}
+
+.featureCard {
+  background: var(--white);
+  border: 1px solid var(--border);
+  padding: 40px 36px;
+  position: relative;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.featureCard::before {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 3px;
+  background: var(--gold);
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform 0.35s ease;
+}
+
+.featureCard:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 16px 48px rgba(0, 0, 0, 0.08);
+}
+
+.featureCard:hover::before {
+  transform: scaleX(1);
+}
+
+.featureCard h3 {
+  font-family: var(--font-display);
+  font-size: 24px;
+  font-weight: 600;
+  color: var(--black);
+  margin-bottom: 12px;
+}
+
+.featureCard p {
+  font-size: 14px;
+  line-height: 1.75;
+  color: var(--mid);
+  margin: 0;
+}
+
+/* CTA */
+.ctaSection {
+  padding: 0 !important;
+}
+
+.ctaInner {
+  background: var(--black);
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  min-height: 460px;
+  position: relative;
+}
+
+.ctaText {
+  padding: 80px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  position: relative;
+  z-index: 1;
+}
+
+.ctaDesc {
+  font-size: 15px;
+  line-height: 1.75;
+  color: rgba(248, 245, 240, 0.6);
+  margin-bottom: 36px;
+  max-width: 480px;
+}
+
+.ctaImage {
+  position: relative;
+  overflow: hidden;
+}
+
+.ctaImage::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(90deg, var(--black) 0%, transparent 50%);
+  z-index: 1;
+  pointer-events: none;
+}
+
+@media (max-width: 960px) {
+  .featuresGrid {
+    grid-template-columns: 1fr;
+  }
+
+  .ctaInner {
+    grid-template-columns: 1fr;
+  }
+
+  .ctaImage {
+    display: none;
+  }
+
+  .ctaText {
+    padding: 56px 24px;
+  }
+}

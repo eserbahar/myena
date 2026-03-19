@@ -1,0 +1,125 @@
+.footer {
+  background: var(--black);
+  color: rgba(248, 245, 240, 0.6);
+  padding: 64px 80px 32px;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: 1.5fr 1fr 1fr;
+  gap: 48px;
+  margin-bottom: 48px;
+  padding-bottom: 48px;
+  border-bottom: 1px solid rgba(184, 154, 94, 0.15);
+}
+
+.logo {
+  font-family: var(--font-display);
+  font-size: 28px;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  color: var(--white);
+  display: block;
+  margin-bottom: 16px;
+}
+
+.logo span {
+  color: var(--gold);
+}
+
+.brand p {
+  font-size: 13px;
+  line-height: 1.7;
+  color: rgba(248, 245, 240, 0.4);
+  max-width: 320px;
+  margin-bottom: 20px;
+}
+
+.contactLines {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  font-size: 13px;
+  color: rgba(248, 245, 240, 0.4);
+}
+
+.contactLines a {
+  color: var(--gold-light);
+  text-decoration: none;
+  transition: color 0.2s;
+}
+
+.contactLines a:hover {
+  color: var(--white);
+}
+
+.col h5 {
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--gold);
+  margin-bottom: 20px;
+}
+
+.col ul {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.col ul li a {
+  font-size: 13px;
+  color: rgba(248, 245, 240, 0.5);
+  text-decoration: none;
+  transition: color 0.2s;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.col ul li a::before {
+  content: '—';
+  font-size: 10px;
+  color: var(--gold);
+  opacity: 0.6;
+}
+
+.col ul li a:hover {
+  color: var(--gold-light);
+}
+
+.bottom {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 12px;
+  color: rgba(248, 245, 240, 0.3);
+}
+
+.bottom a {
+  color: rgba(248, 245, 240, 0.35);
+  text-decoration: none;
+  transition: color 0.2s;
+}
+
+.bottom a:hover {
+  color: var(--gold-light);
+}
+
+@media (max-width: 960px) {
+  .footer {
+    padding: 48px 24px 24px;
+  }
+
+  .grid {
+    grid-template-columns: 1fr;
+  }
+
+  .bottom {
+    flex-direction: column;
+    gap: 8px;
+    text-align: center;
+  }
+}

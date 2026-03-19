@@ -1,0 +1,91 @@
+.grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 80px;
+  align-items: center;
+}
+
+.images {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  grid-template-rows: auto auto;
+  gap: 12px;
+}
+
+.img {
+  position: relative;
+  overflow: hidden;
+  border: 1px solid var(--border);
+  height: 220px;
+}
+
+.img:hover img {
+  transform: scale(1.04);
+}
+
+.tall {
+  grid-row: span 2;
+  height: auto;
+  min-height: 452px;
+}
+
+.content .body {
+  font-size: 15px;
+  line-height: 1.8;
+  color: var(--mid);
+  margin-bottom: 20px;
+}
+
+.mvGrid {
+  margin-top: 40px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 24px;
+}
+
+.mvCard {
+  padding: 28px;
+  border: 1px solid var(--border);
+  background: var(--white);
+}
+
+.mvCard h4 {
+  font-family: var(--font-display);
+  font-size: 20px;
+  font-weight: 600;
+  color: var(--black);
+  margin-bottom: 10px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.mvCard h4::before {
+  content: '';
+  width: 24px;
+  height: 1px;
+  background: var(--gold);
+  flex-shrink: 0;
+}
+
+.mvCard p {
+  font-size: 13px;
+  line-height: 1.7;
+  color: var(--mid);
+  margin: 0;
+}
+
+@media (max-width: 960px) {
+  .grid {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+
+  .images {
+    display: none;
+  }
+
+  .mvGrid {
+    grid-template-columns: 1fr;
+  }
+}
